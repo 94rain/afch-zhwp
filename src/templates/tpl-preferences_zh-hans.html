@@ -11,6 +11,14 @@
 		<label for="autoOpen" class="afch-label">在打开草稿页面时自动启动AFCH脚本</label>
 		<input type="checkbox" id="autoOpen" class="afch-input" {{#autoOpen}}checked{{/autoOpen}} />
 	</div>
+	<div id="draftWatchlistWrapper">
+		<label for="draftWatchlist" class="afch-label">编辑草稿时</label>
+		<select id="draftWatchlist" class="afch-input">
+			<option value="preferences">遵循维基百科的监视列表偏好设置</option>
+			<option value="watch">将草稿加入监视列表</option>
+			<option value="nochange">不改变草稿的监视状态</option>
+		</select>
+	</div>
 	<div id="launchLinkPositionWrapper">
 		<label for="launchLinkPosition" class="afch-label">"审核草稿 (AFCH)"链接的位置</label>
 		<select id="launchLinkPosition" class="afch-input">
