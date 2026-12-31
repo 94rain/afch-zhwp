@@ -1191,6 +1191,10 @@ var Hogan = {};
 					summary: options.summary + AFCH.consts.summaryAd
 				};
 
+				if ( pagename === AFCH.consts.pagename ) {
+					request.watchlist = AFCH.prefs.draftWatchlist;
+				}
+
 				// Depending on mode, set appendtext=text or prependtext=text,
 				// which overrides the default text option
 				if ( options.mode ) {
@@ -1744,6 +1748,7 @@ var Hogan = {};
 	 */
 			this.prefDefaults = {
 				autoOpen: false,
+				draftWatchlist: 'preferences',
 				logCsd: true,
 				launchLinkPosition: 'p-cactions'
 			};
